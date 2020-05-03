@@ -7,7 +7,7 @@ FSDA (Flexible Statistics and Data Analysis) extends MATLAB and the Statistics T
 ### Go get it!
 
 You find the download section on 
-"MATLAB Central":www.mathworks.com/matlabcentral/fileexchange/72999-fsda; 
+"MATLAB Central": [http://www.mathworks.com/matlabcentral/fileexchange/72999-fsda](http://www.mathworks.com/matlabcentral/fileexchange/72999-fsda) 
 
 if you like the toolbox, you can rate it on this page to make it stick out more to other users.
 
