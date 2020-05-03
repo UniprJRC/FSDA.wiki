@@ -11,15 +11,14 @@ if you like the toolbox, you can rate it on this page to make it stick out more 
 
 FSDA Toolbox contains more than 200 routines to assess and understand data affected by multiple outliers. FSDA routines cover, multiple regression, multivariate data analysis, classification and transformations. FSDA also includes interactive tools for analyzing and modeling data, learning and teaching statistics. Every .m function has its corresponding HTML page in Mathworks style (which is generated automatically). The documentation system is perfectly integrated into the Mathworks framework.
 
-### h3. HTML documentation
+### HTML documentation in Mathworks style
 
 The documentation can be found in the supplementary software section of MATLAB help system.
 A copy of the documentation can be found at the web address below
-"http://rosa.unipr.it/FSDA/guide.html":http://rosa.unipr.it/FSDA/guide.html
+[http://rosa.unipr.it/FSDA/guide.html](http://rosa.unipr.it/FSDA/guide.html)
 
-*
-!rosa.unipr.it/FSDA/demos/FSDAentrypage.jpg!
-*
+![](http://rosa.unipr.it/FSDA/demos/FSDAentrypage.jpg)
+
 
 ###  Feedback
 
