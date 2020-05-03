@@ -1,14 +1,11 @@
 # This is the wiki page of FSDA
 
 
-| Command | Description |
-| --- | --- |
-| git status | List all new or modified files |
-| git diff | Show file differences that haven't been staged |
+![FSDA](https://it.mathworks.com/matlabcentral/mlc-downloads/downloads/8e8c500e-aff8-451e-a8c3-34923090f70d/6cd86aac-67df-4612-b773-3ea6dd1c35b6/images/screenshot.png) | 
 
-
-| ![FSDA](https://it.mathworks.com/matlabcentral/mlc-downloads/downloads/8e8c500e-aff8-451e-a8c3-34923090f70d/6cd86aac-67df-4612-b773-3ea6dd1c35b6/images/screenshot.png) | 
-FSDA (Flexible Statistics and Data Analysis) extends MATLAB and the Statistics Toolbox for the robust analysis of data sets affected by different sources of heterogeneity. It includes the main traditional robust multivariate and regression techniques (LMS, LTS, MCD, MVE, MM and S estimation) and the Forward Search approach. Tools are available for robust data transformation and robust model selection. The exploratory plots produced by the statistical functions are enriched with flexible dynamic interaction options, based on brushing, linking, annotation and filtering paradigms. The documentation is extensive and fully integrated in the classical documentation system and style of MATLAB. Documentation pages include code fragments with examples taken from the robust statistics literature. The corresponding datasets (about 50, currently) are available in textual (.txt) and binary (.mat) formats. Code for any function is open and extensible. |
+| Logo | Description |
+| ------------- | ------------- |
+| ![](http://rosa.unipr.it/FSDA/demos/ParmaJRC.jpg)  |  FSDA (Flexible Statistics and Data Analysis) extends MATLAB and the Statistics Toolbox for the robust analysis of data sets affected by different sources of heterogeneity. It includes the main traditional robust multivariate and regression techniques (LMS, LTS, MCD, MVE, MM and S estimation) and the Forward Search approach. Tools are available for robust data transformation and robust model selection. The exploratory plots produced by the statistical functions are enriched with flexible dynamic interaction options, based on brushing, linking, annotation and filtering paradigms. The documentation is extensive and fully integrated in the classical documentation system and style of MATLAB. Documentation pages include code fragments with examples taken from the robust statistics literature. The corresponding datasets (about 50, currently) are available in textual (.txt) and binary (.mat) formats. Code for any function is open and extensible. |
 
 
 ### Go get it!
