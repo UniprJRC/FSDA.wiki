@@ -16,7 +16,7 @@ h3. HTML documentation
 The documentation can be found in the supplementary software section of MATLAB help system.
 A copy of the documentation can be found at the web address below
 "http://rosa.unipr.it/FSDA/guide.html":http://rosa.unipr.it/FSDA/guide.html
-
+!rosa.unipr.it/FSDA/demos/FSDAentrypage.jpg!
 
 
 h2. Feedback
