@@ -1,6 +1,3 @@
-uno
-due 
-tre
-quattro
-cinque 
-sei
+### see also:
+
+[FSDAR on Github](https://github.com/cran/fsdaR)
