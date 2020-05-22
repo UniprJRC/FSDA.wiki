@@ -1,4 +1,1 @@
-
-***
-
-Jump to: [[Home]] | [[Index]]
+[HTML documentation](http://rosa.unipr.it/FSDA/guide.html) |  [Alphabetical list of functions](http://rosa.unipr.it/FSDA/function-alpha.html) | [Categorical list of functions](http://rosa.unipr.it/FSDA/function-cate.html) 
