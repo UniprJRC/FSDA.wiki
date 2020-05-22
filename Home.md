@@ -31,5 +31,7 @@ A copy of the documentation can be found at the web address below
 ###  Feedback
 
 If you experience bugs or have feature requests, please do not hesitate to file an issue right here on GitHub. The issue should include the following:
+
     1. A minimal MATLAB code reproducing your issue. Either with generic data or your data uploaded as a zip file
+
     2. Which version of FSDA you are using and which version of MATLAB you have. 
