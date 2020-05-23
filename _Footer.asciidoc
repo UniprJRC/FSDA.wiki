@@ -1,0 +1,9 @@
+[FSDA HTML documentation](http://rosa.unipr.it/FSDA/guide.html) |  [FSDA Alphabetical list of functions](http://rosa.unipr.it/FSDA/function-alpha.html) | [FSDA Categorical list of functions](http://rosa.unipr.it/FSDA/function-cate.html) 
+
+ifdef::linkattrs[]
+[http-inlinemacro]
+<a href="{name}:{target}"{window? target="{window}"}{role? class="{role}"}>{1={name}:{target}}</a>
+endif::linkattrs[]
+
+
+https://asciidoctor.org[Asciidoctor]
