@@ -9,3 +9,11 @@ endif::linkattrs[]
 https://asciidoctor.org[Asciidoctor]
 
 http://rosa.unipr.it/FSDA/function-alpha.html[XXXXX,window=_blank]
+
+:linkattrs:
+ 
+http://mrhaki.blogspot.com[Messages from mrhaki, window="_blank"]
+ 
+// Because window=_blank is used often we can 
+// use the shortcut ^.
+http://mrhaki.blogspot.com[Messages from mrhaki^, role="ext-link"]
