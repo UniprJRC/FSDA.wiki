@@ -8,4 +8,4 @@ endif::linkattrs[]
 
 https://asciidoctor.org[Asciidoctor]
 
-http://rosa.unipr.it/FSDA/function-alpha.html[XXXXX,role=external,window=_blank]
+http://rosa.unipr.it/FSDA/function-alpha.html[XXXXX,window=_blank]
